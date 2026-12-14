@@ -1,2 +1,2 @@
-# my-final-project
+# my-final-project.github.io
 my-final-project
